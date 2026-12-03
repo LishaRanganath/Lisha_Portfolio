@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/Lisha_Portfolio/static/css/main.34bc521f.css",
-    "main.js": "/Lisha_Portfolio/static/js/main.89190d53.js",
+    "main.js": "/Lisha_Portfolio/static/js/main.d1f5626a.js",
     "static/js/453.05f1d2d5.chunk.js": "/Lisha_Portfolio/static/js/453.05f1d2d5.chunk.js",
     "static/media/1770664898155.jpeg": "/Lisha_Portfolio/static/media/1770664898155.e395078f859b45f44f8b.jpeg",
     "index.html": "/Lisha_Portfolio/index.html",
     "main.34bc521f.css.map": "/Lisha_Portfolio/static/css/main.34bc521f.css.map",
-    "main.89190d53.js.map": "/Lisha_Portfolio/static/js/main.89190d53.js.map",
+    "main.d1f5626a.js.map": "/Lisha_Portfolio/static/js/main.d1f5626a.js.map",
     "453.05f1d2d5.chunk.js.map": "/Lisha_Portfolio/static/js/453.05f1d2d5.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.34bc521f.css",
-    "static/js/main.89190d53.js"
+    "static/js/main.d1f5626a.js"
   ]
 }
