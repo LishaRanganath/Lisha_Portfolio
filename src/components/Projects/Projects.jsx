@@ -96,6 +96,21 @@ const projectsData = [
   },
   {
     number: '07',
+    title: 'Reproducing TaskAug for ECG Augmentation & PyHealth Contribution',
+    category: 'Big Data for Health · Open Source · Georgia Tech',
+    desc: 'Reproducibility study of "Data Augmentation for Electrocardiograms" (Raghu et al., CHIL 2022) for Georgia Tech\'s Big Data for Health course (CSE6250). Reproduced TaskAug on the PTB-XL dataset, tested three original hypotheses, and contributed code to the open-source PyHealth library (PR #1614).',
+    highlights: [
+      'Reproduced the TaskAug method on four PTB-XL diagnoses (MI, HYP, STTC, CD) with 1,000 training ECGs — K=2 AUROC within 0.002 of the paper on three of four diagnoses',
+      'Varied TaskAug stages (K=1, 2, 3) against a no-augmentation baseline; best K differed by diagnosis within single-seed noise',
+      'Contributed to PyHealth (PR #1614): single-diagnosis binary tasks, 1D ResNet baseline, configurable TaskAug model, example script with offline synthetic mode — 13 unit tests with 96–100% coverage per file',
+      'Tested three hypotheses: TaskAug vs fixed augmentations, data-efficiency gains, and per-diagnosis policy differences — none supported, reported limits honestly (two seeds, low power)',
+      'Documented honest limitations: PyHealth model applies augmentation but excludes the paper\'s bilevel policy optimization; depth experiment is single-seed',
+    ],
+    tags: ['Python', 'PyTorch', 'PyHealth', 'WFDB', 'pytest', 'ruff', 'GitHub Actions', 'Google Colab'],
+    link: 'https://github.com/sunlabuiuc/PyHealth/pull/1614',
+  },
+  {
+    number: '08',
     title: 'Wildlife Trafficking Data Analysis Pipeline',
     category: 'Data Analytics · Visualization · Georgia Tech',
     status: 'In Progress',
@@ -110,7 +125,7 @@ const projectsData = [
     tags: ['Python', 'SQLite', 'D3.js', 'Flask', 'REST APIs', 'OpenRefine', 'Docker'],
   },
   {
-    number: '08',
+    number: '09',
     title: 'Dance Posture Detection',
     category: 'Computer Vision · Mini Project 2022',
     desc: 'Built as a mini project in my Bachelors (group of 2), inspired by our shared passion for classical dance. The website helps beginners correct their dance postures and hand gestures in real time without needing a teacher.',
