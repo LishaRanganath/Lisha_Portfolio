@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/Lisha_Portfolio/static/css/main.8b353618.css",
-    "main.js": "/Lisha_Portfolio/static/js/main.70f02728.js",
-    "static/js/453.26d03257.chunk.js": "/Lisha_Portfolio/static/js/453.26d03257.chunk.js",
+    "main.css": "/Lisha_Portfolio/static/css/main.34bc521f.css",
+    "main.js": "/Lisha_Portfolio/static/js/main.89190d53.js",
+    "static/js/453.05f1d2d5.chunk.js": "/Lisha_Portfolio/static/js/453.05f1d2d5.chunk.js",
     "static/media/1770664898155.jpeg": "/Lisha_Portfolio/static/media/1770664898155.e395078f859b45f44f8b.jpeg",
     "index.html": "/Lisha_Portfolio/index.html",
-    "main.8b353618.css.map": "/Lisha_Portfolio/static/css/main.8b353618.css.map",
-    "main.70f02728.js.map": "/Lisha_Portfolio/static/js/main.70f02728.js.map",
-    "453.26d03257.chunk.js.map": "/Lisha_Portfolio/static/js/453.26d03257.chunk.js.map"
+    "main.34bc521f.css.map": "/Lisha_Portfolio/static/css/main.34bc521f.css.map",
+    "main.89190d53.js.map": "/Lisha_Portfolio/static/js/main.89190d53.js.map",
+    "453.05f1d2d5.chunk.js.map": "/Lisha_Portfolio/static/js/453.05f1d2d5.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.8b353618.css",
-    "static/js/main.70f02728.js"
+    "static/css/main.34bc521f.css",
+    "static/js/main.89190d53.js"
   ]
 }
