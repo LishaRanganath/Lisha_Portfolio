@@ -18,6 +18,36 @@ const projectsData = [
   },
   {
     number: '02',
+    title: 'Explainable Book Recommendations with User-Controllable Preferences',
+    category: 'Data & Visual Analytics · Team Project · Georgia Tech',
+    desc: 'Built an explainable book recommendation system combining collaborative filtering (SVD), content-based features, and a hybrid model with interactive user controls and per-recommendation explanations. Addressed the cold-start problem using internal metadata and external Wikidata, deployed via a Streamlit app. Team of 5 for Georgia Tech\'s CSE6242 (DVA).',
+    highlights: [
+      'Cleaned and preprocessed 1M Goodreads interactions across 5 genre subsets — applied iterative 5-user/3-book rating filters, resulting in 415K ratings from 7,665 users and 32,031 books',
+      'Built SVD (PureSVD), content-based (TF-IDF shelf tags + genre + numeric features), and hybrid recommendation models — SVD k=100 more than doubled Most Popular baseline precision (0.0497 vs 0.0235)',
+      'Generated per-recommendation explanations showing the most similar previously-liked book and shared shelf tags via cosine similarity and TF-IDF',
+      'Addressed cold-start using internal metadata (Nearest Neighbors linking bottom-10% to top-10% books) and external Wikidata SPARQL queries with Linked Data Semantic Distance scoring',
+      'Built a Streamlit app with existing-user emulation and new-user seeding, adjustable collaborative/content weight slider, genre/page-count/rating/year filters, and popular vs lesser-known book toggles',
+      'Evaluated with Precision@10, Recall@10, nDCG@10, and catalog coverage on a temporal train/test split — SVD k=100 achieved 6.18% coverage vs 0.14% for Most Popular',
+    ],
+    tags: ['Python', 'SVD', 'TF-IDF', 'Streamlit', 'Wikidata', 'SPARQL', 'scikit-learn', 'Pandas', 'Recommendation Systems'],
+  },
+  {
+    number: '03',
+    title: 'Reproducing TaskAug for ECG Augmentation & PyHealth Contribution',
+    category: 'Big Data for Health · Open Source · Georgia Tech',
+    desc: 'Reproducibility study of "Data Augmentation for Electrocardiograms" (Raghu et al., CHIL 2022) for Georgia Tech\'s Big Data for Health course (CSE6250). Reproduced TaskAug on the PTB-XL dataset, tested three original hypotheses, and contributed code to the open-source PyHealth library (PR #1614).',
+    highlights: [
+      'Reproduced the TaskAug method on four PTB-XL diagnoses (MI, HYP, STTC, CD) with 1,000 training ECGs — K=2 AUROC within 0.002 of the paper on three of four diagnoses',
+      'Varied TaskAug stages (K=1, 2, 3) against a no-augmentation baseline; best K differed by diagnosis within single-seed noise',
+      'Contributed to PyHealth (PR #1614): single-diagnosis binary tasks, 1D ResNet baseline, configurable TaskAug model, example script with offline synthetic mode — 13 unit tests with 96–100% coverage per file',
+      'Tested three hypotheses: TaskAug vs fixed augmentations, data-efficiency gains, and per-diagnosis policy differences — none supported, reported limits honestly (two seeds, low power)',
+      'Documented honest limitations: PyHealth model applies augmentation but excludes the paper\'s bilevel policy optimization; depth experiment is single-seed',
+    ],
+    tags: ['Python', 'PyTorch', 'PyHealth', 'WFDB', 'pytest', 'ruff', 'GitHub Actions', 'Google Colab'],
+    link: 'https://github.com/sunlabuiuc/PyHealth/pull/1614',
+  },
+  {
+    number: '04',
     title: 'Automated Navigation Systems for Job Portals – A Survey on Multilingual Chatbots and Resume Builders and Parsers',
     category: 'Full Stack · NLP · IEEE Published 2024',
     desc: 'Final year team project (group of 4) presented and published at the IEEE Conference held at BMSCE in 2024. Originally sourced from an All India Hackathon problem statement — built a bilingual automated platform to help native job seekers access opportunities across languages and sectors.',
@@ -31,7 +61,7 @@ const projectsData = [
     tags: ['Python', 'NLP', 'NMT', 'Streamlit', 'Google Translate API', 'Web Scraping', 'Firebase', 'JavaScript'],
   },
   {
-    number: '03',
+    number: '05',
     title: 'Paying Guest App',
     category: 'Full Stack · MVC · Internship Project 2024',
     desc: 'Built during my internship learning period in 2024 to understand MVC architecture and automated testing with Pytest. A full-stack rental platform with three distinct role-based interfaces for users, owners, and admins.',
@@ -46,7 +76,7 @@ const projectsData = [
     link: 'https://github.com/LishaRanganath/PayingGuestApp',
   },
   {
-    number: '04',
+    number: '06',
     title: 'Barrier Synchronization Algorithms for Scalable Memory Systems',
     category: 'Parallel Computing · HPC · Advanced OS · Georgia Tech',
     desc: 'Designed, implemented, and benchmarked scalable barrier synchronization algorithms for shared and distributed memory systems as part of the Advanced Operating Systems coursework at Georgia Tech, evaluated on the PACE HPC cluster.',
@@ -61,7 +91,7 @@ const projectsData = [
     link: 'https://github.com/rickyssj2/Project-2',
   },
   {
-    number: '05',
+    number: '07',
     title: 'Power Grid Simulation System',
     category: 'Full Stack · Software Architecture & Design · Georgia Tech',
     desc: 'Full-stack power grid management simulator built for Georgia Tech\'s Software Architecture & Design course (CS6310). The system models power companies, generation plants, distribution infrastructure, and customer billing with real-time simulation of equipment degradation, breakdowns, and repairs.',
@@ -79,7 +109,7 @@ const projectsData = [
     tags: ['Java', 'JavaScript', 'CSS', 'SQL', 'React 19', 'Spring Boot', 'JPA/Hibernate', 'H2 Database', 'REST API', 'Docker', 'Maven', 'Node.js'],
   },
   {
-    number: '06',
+    number: '08',
     title: 'Healthcare Mortality Prediction',
     category: 'Big Data Analytics in Healthcare · Georgia Tech',
     desc: 'End-to-end machine learning pipeline for patient mortality prediction using clinical event data (MIMIC database), built for Georgia Tech\'s Big Data Analytics in Healthcare course (CSE6250). Covers data preprocessing, feature engineering, model training, cross-validation, and model optimization.',
@@ -93,36 +123,6 @@ const projectsData = [
     ],
     tags: ['Python', 'pandas', 'NumPy', 'scikit-learn', 'SciPy', 'Machine Learning', 'Clinical Data', 'SVMLight', 'Cross-Validation'],
     link: 'https://github.com/LishaRanganath/healthcare_mortality_prediction',
-  },
-  {
-    number: '07',
-    title: 'Reproducing TaskAug for ECG Augmentation & PyHealth Contribution',
-    category: 'Big Data for Health · Open Source · Georgia Tech',
-    desc: 'Reproducibility study of "Data Augmentation for Electrocardiograms" (Raghu et al., CHIL 2022) for Georgia Tech\'s Big Data for Health course (CSE6250). Reproduced TaskAug on the PTB-XL dataset, tested three original hypotheses, and contributed code to the open-source PyHealth library (PR #1614).',
-    highlights: [
-      'Reproduced the TaskAug method on four PTB-XL diagnoses (MI, HYP, STTC, CD) with 1,000 training ECGs — K=2 AUROC within 0.002 of the paper on three of four diagnoses',
-      'Varied TaskAug stages (K=1, 2, 3) against a no-augmentation baseline; best K differed by diagnosis within single-seed noise',
-      'Contributed to PyHealth (PR #1614): single-diagnosis binary tasks, 1D ResNet baseline, configurable TaskAug model, example script with offline synthetic mode — 13 unit tests with 96–100% coverage per file',
-      'Tested three hypotheses: TaskAug vs fixed augmentations, data-efficiency gains, and per-diagnosis policy differences — none supported, reported limits honestly (two seeds, low power)',
-      'Documented honest limitations: PyHealth model applies augmentation but excludes the paper\'s bilevel policy optimization; depth experiment is single-seed',
-    ],
-    tags: ['Python', 'PyTorch', 'PyHealth', 'WFDB', 'pytest', 'ruff', 'GitHub Actions', 'Google Colab'],
-    link: 'https://github.com/sunlabuiuc/PyHealth/pull/1614',
-  },
-  {
-    number: '08',
-    title: 'Explainable Book Recommendations with User-Controllable Preferences',
-    category: 'Data & Visual Analytics · Team Project · Georgia Tech',
-    desc: 'Built an explainable book recommendation system combining collaborative filtering (SVD), content-based features, and a hybrid model with interactive user controls and per-recommendation explanations. Addressed the cold-start problem using internal metadata and external Wikidata, deployed via a Streamlit app. Team of 5 for Georgia Tech\'s CSE6242 (DVA).',
-    highlights: [
-      'Cleaned and preprocessed 1M Goodreads interactions across 5 genre subsets — applied iterative 5-user/3-book rating filters, resulting in 415K ratings from 7,665 users and 32,031 books',
-      'Built SVD (PureSVD), content-based (TF-IDF shelf tags + genre + numeric features), and hybrid recommendation models — SVD k=100 more than doubled Most Popular baseline precision (0.0497 vs 0.0235)',
-      'Generated per-recommendation explanations showing the most similar previously-liked book and shared shelf tags via cosine similarity and TF-IDF',
-      'Addressed cold-start using internal metadata (Nearest Neighbors linking bottom-10% to top-10% books) and external Wikidata SPARQL queries with Linked Data Semantic Distance scoring',
-      'Built a Streamlit app with existing-user emulation and new-user seeding, adjustable collaborative/content weight slider, genre/page-count/rating/year filters, and popular vs lesser-known book toggles',
-      'Evaluated with Precision@10, Recall@10, nDCG@10, and catalog coverage on a temporal train/test split — SVD k=100 achieved 6.18% coverage vs 0.14% for Most Popular',
-    ],
-    tags: ['Python', 'SVD', 'TF-IDF', 'Streamlit', 'Wikidata', 'SPARQL', 'scikit-learn', 'Pandas', 'Recommendation Systems'],
   },
   {
     number: '09',
@@ -183,21 +183,6 @@ const projectsData = [
     ],
     tags: ['Python', 'SQLite', 'D3.js', 'Flask', 'REST APIs', 'OpenRefine', 'Docker'],
   },
-  {
-    number: '13',
-    title: 'Dance Posture Detection',
-    category: 'Computer Vision · Mini Project 2022',
-    desc: 'Built as a mini project in my Bachelors (group of 2), inspired by our shared passion for classical dance. The website helps beginners correct their dance postures and hand gestures in real time without needing a teacher.',
-    highlights: [
-      'Users stand in front of the camera and copy poses shown on screen — system estimates correctness using body keypoints (knee, elbow, etc.) via PoseNet on TensorFlow',
-      'Proceeds to the next pose on a successful match, otherwise prompts the user to retry',
-      'Implemented hand gesture recognition for classical dance mudras using MediaPipe',
-      'Built front-end with HTML, CSS, and JavaScript; backend with PHP on Apache server for request handling and user data storage',
-    ],
-    tags: ['JavaScript', 'HTML', 'CSS', 'PHP', 'Apache', 'TensorFlow', 'PoseNet', 'MediaPipe'],
-    link: 'https://github.com/LishaRanganath/Dance_Web_Page',
-  },
-
 ];
 
 function Projects() {
