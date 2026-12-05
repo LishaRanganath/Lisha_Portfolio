@@ -111,6 +111,21 @@ const projectsData = [
   },
   {
     number: '08',
+    title: 'Explainable Book Recommendations with User-Controllable Preferences',
+    category: 'Data & Visual Analytics · Team Project · Georgia Tech',
+    desc: 'Built an explainable book recommendation system combining collaborative filtering (SVD), content-based features, and a hybrid model with interactive user controls and per-recommendation explanations. Addressed the cold-start problem using internal metadata and external Wikidata, deployed via a Streamlit app. Team of 5 for Georgia Tech\'s CSE6242 (DVA).',
+    highlights: [
+      'Cleaned and preprocessed 1M Goodreads interactions across 5 genre subsets — applied iterative 5-user/3-book rating filters, resulting in 415K ratings from 7,665 users and 32,031 books',
+      'Built SVD (PureSVD), content-based (TF-IDF shelf tags + genre + numeric features), and hybrid recommendation models — SVD k=100 more than doubled Most Popular baseline precision (0.0497 vs 0.0235)',
+      'Generated per-recommendation explanations showing the most similar previously-liked book and shared shelf tags via cosine similarity and TF-IDF',
+      'Addressed cold-start using internal metadata (Nearest Neighbors linking bottom-10% to top-10% books) and external Wikidata SPARQL queries with Linked Data Semantic Distance scoring',
+      'Built a Streamlit app with existing-user emulation and new-user seeding, adjustable collaborative/content weight slider, genre/page-count/rating/year filters, and popular vs lesser-known book toggles',
+      'Evaluated with Precision@10, Recall@10, nDCG@10, and catalog coverage on a temporal train/test split — SVD k=100 achieved 6.18% coverage vs 0.14% for Most Popular',
+    ],
+    tags: ['Python', 'SVD', 'TF-IDF', 'Streamlit', 'Wikidata', 'SPARQL', 'scikit-learn', 'Pandas', 'Recommendation Systems'],
+  },
+  {
+    number: '09',
     title: 'ICU Mortality Prediction with PySpark',
     category: 'Big Data Analytics in Healthcare · Georgia Tech',
     desc: 'Built an end-to-end patient mortality prediction pipeline using PySpark on Google Colab for Georgia Tech\'s Big Data for Health course (CSE6250). Processed ICU clinical event data, constructed sparse feature vectors, and implemented Logistic Regression with SGD from scratch.',
@@ -124,7 +139,7 @@ const projectsData = [
     tags: ['Python', 'PySpark', 'Logistic Regression', 'SGD', 'SVMLight', 'Google Colab', 'Machine Learning'],
   },
   {
-    number: '09',
+    number: '10',
     title: 'Patient Phenotyping with Rule-Based & Clustering Methods',
     category: 'Big Data Analytics in Healthcare · Georgia Tech',
     desc: 'Implemented supervised and unsupervised patient phenotyping pipelines using PySpark on Google Colab for Georgia Tech\'s Big Data for Health course (CSE6250). Applied PheKB rule-based algorithms for Type-2 Diabetes classification and K-Means/GMM clustering for phenotype discovery.',
@@ -139,7 +154,7 @@ const projectsData = [
     tags: ['Python', 'PySpark', 'K-Means', 'GMM', 'Phenotyping', 'PheKB', 'Google Colab', 'Machine Learning', 'Clustering'],
   },
   {
-    number: '10',
+    number: '11',
     title: 'Deep Learning for Seizure Classification & EHR Mortality Prediction',
     category: 'Big Data Analytics in Healthcare · Georgia Tech',
     desc: 'Implemented MLP, CNN, and RNN models for epileptic seizure classification and a variable-length RNN for ICU mortality prediction using longitudinal EHR data, as part of Georgia Tech\'s Big Data for Health course (CSE6250). Built end-to-end pipelines from data preprocessing through model training, evaluation, and Kaggle competition submission.',
@@ -155,7 +170,7 @@ const projectsData = [
     tags: ['Python', 'PyTorch', 'MLP', 'CNN', 'RNN', 'GRU', 'MIMIC-III', 'EEG', 'Deep Learning', 'Kaggle'],
   },
   {
-    number: '11',
+    number: '12',
     title: 'Wildlife Trafficking Data Analysis Pipeline',
     category: 'Data Analytics · Visualization · Georgia Tech',
     desc: 'End-to-end data pipeline analyzing global illegal wildlife trafficking incidents using data from TRAFFIC\'s Wildlife Trade Portal. Combines graph analysis, SQL querying, interactive visualization, and data cleaning to uncover trafficking patterns.',
@@ -169,7 +184,7 @@ const projectsData = [
     tags: ['Python', 'SQLite', 'D3.js', 'Flask', 'REST APIs', 'OpenRefine', 'Docker'],
   },
   {
-    number: '12',
+    number: '13',
     title: 'Dance Posture Detection',
     category: 'Computer Vision · Mini Project 2022',
     desc: 'Built as a mini project in my Bachelors (group of 2), inspired by our shared passion for classical dance. The website helps beginners correct their dance postures and hand gestures in real time without needing a teacher.',
