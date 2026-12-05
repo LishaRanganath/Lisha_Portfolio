@@ -183,6 +183,48 @@ const projectsData = [
     ],
     tags: ['Python', 'SQLite', 'D3.js', 'Flask', 'REST APIs', 'OpenRefine', 'Docker'],
   },
+  {
+    number: '13',
+    title: 'Interactive Data Visualizations with Tableau, D3.js & Vega-Lite',
+    category: 'Data & Visual Analytics · Georgia Tech',
+    desc: 'Built a suite of interactive data visualizations using Tableau, D3.js (v5), and Vega-Lite for Georgia Tech\'s Data & Visual Analytics course (CSE6242). Projects spanned board game analytics with designed tables, grouped/stacked bar charts, force-directed graphs, temporal line charts, and a choropleth map of global wildlife trafficking incidents.',
+    highlights: [
+      'Designed good table visualizations and grouped/stacked bar charts with filters in Tableau using BoardGameGeek data',
+      'Built a force-directed graph layout in D3.js with scaled node sizes by degree, color gradients, draggable pinning/unpinning, and styled edges based on similarity',
+      'Created multi-layered Vega-Lite line charts with temporal axes, board game ranking overlays, circle markers, legends, and square root/log axis scale comparisons',
+      'Implemented an interactive D3.js frequency polygon with mouseover-triggered horizontal bar charts showing top-5 most-rated games per year and rating',
+      'Built a D3.js choropleth map of wildlife trafficking incidents with year dropdown filtering, quantile-based 4-color gradient, dynamic legend, and d3-tip tooltips showing country-level stats',
+    ],
+    tags: ['D3.js', 'Vega-Lite', 'Tableau', 'JavaScript', 'HTML', 'CSS', 'GeoJSON', 'Data Visualization'],
+  },
+  {
+    number: '14',
+    title: 'Large-Scale Data Analytics with Spark, Docker, AWS & GCP',
+    category: 'Data & Visual Analytics · Georgia Tech',
+    desc: 'Analyzed over 1 billion NYC taxi trip records using PySpark across multiple cloud platforms for Georgia Tech\'s Data & Visual Analytics course (CSE6242). Built data pipelines in Docker, Databricks, AWS (S3 + Athena), and GCP (Dataproc), performing distributed computations on trip statistics, traffic patterns, and peak-hour fare analysis.',
+    highlights: [
+      'Cleaned and analyzed NYC taxi trip data with PySpark in Docker — computed top pickup-dropoff pairs, tip percentages by distance, and hourly traffic speed (AM/PM)',
+      'Performed large-scale Spark DataFrame analysis on Databricks: top locations by activity, borough-level aggregation, daily average pickups by weekday, and peak pickup zones in Brooklyn',
+      'Built and deployed PySpark jobs on AWS using S3 and Athena serverless engine — computed trip statistics, busiest hours, top pickup locations, and average trip distance/duration by hour',
+      'Identified top 10 peak-hour routes (7–9 AM, 4–7 PM) with trip counts and average fares, joining trip data with zone lookups',
+      'Set up GCP Dataproc clusters and Google Storage buckets — filtered trip data by distance/fare ranges, calculated highest tips and total tolls using decimal-precision PySpark operations',
+    ],
+    tags: ['PySpark', 'AWS', 'GCP', 'Databricks', 'Docker', 'S3', 'Athena', 'Dataproc', 'Spark DataFrames', 'Cloud Computing'],
+  },
+  {
+    number: '15',
+    title: 'PageRank, Random Forest & ML with Scikit-Learn',
+    category: 'Data & Visual Analytics · Georgia Tech',
+    desc: 'Implemented PageRank algorithm and Random Forest classifier from scratch, and trained multiple ML models using Scikit-learn for Georgia Tech\'s Data & Visual Analytics course (CSE6242). Applied these on a 1M-node graph network and a breast cancer classification dataset.',
+    highlights: [
+      'Implemented simplified and personalized PageRank from scratch using power iteration on a graph with ~1M nodes and ~3M edges, with configurable damping factor and iteration count',
+      'Built a Random Forest classifier from scratch using entropy-based information gain, bootstrap sampling, and out-of-bag error estimation — achieved 90%+ accuracy on breast cancer data',
+      'Trained Linear Regression, Random Forest, and SVM classifiers using Scikit-learn with hyperparameter tuning via GridSearchCV',
+      'Standardized features with StandardScaler for SVM, reported cross-validation rank/mean test scores across kernel and C parameter combinations',
+      'Performed PCA dimensionality reduction (30→8 components), analyzed explained variance ratios, singular values, and identified top 5 features contributing to variance',
+    ],
+    tags: ['Python', 'PageRank', 'Random Forest', 'Scikit-learn', 'SVM', 'PCA', 'GridSearchCV', 'Machine Learning', 'Graph Algorithms'],
+  },
 ];
 
 function Projects() {
