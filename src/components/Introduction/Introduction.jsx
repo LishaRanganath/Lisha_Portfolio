@@ -35,14 +35,6 @@ function Introduction() {
               ))}
             </div>
             <div className="introduction__actions">
-              <a
-                href="https://drive.google.com/uc?export=download&id=1q1UvWJoyxsbPa-XjRt6cCRe7D1QqL17M"
-                className="introduction__btn introduction__btn--primary"
-                download
-                rel="noopener noreferrer"
-              >
-                Download Resume ↗
-              </a>
             </div>
           </div>
         </div>
